@@ -151,7 +151,7 @@ python -m venv .venv
 * 半衰期約為 6.9315 s
 * A 最終濃度約為 0.0067 mol/L
 * B 最終濃度約為 0.9933 mol/L
-[單一一級反應](images/Figure_1.png)
+![單一一級反應](Figure_1.png)
 ### 4.2 串聯反應
 測試參數：
 * k1 = 0.2 (1/s)
@@ -161,7 +161,7 @@ python -m venv .venv
 執行結果：
 * B 最大濃度約為 0.5000 mol/L
 * B 達到最大濃度的時間約為 6.93 s
-[串聯反應](images/Figure_2.png)
+![串聯反應](Figure_2.png)
 ### 4.3 並聯反應
 測試參數：
 * k1 = 0.2 (1/s)
@@ -173,7 +173,7 @@ python -m venv .venv
 * C 最終濃度約為 0.3333 mol/L
 * B 生成比例為 66.67%
 * C 生成比例為 33.33%
-[並聯反應](images/Figure_3.png)
+![並聯反應](Figure_3.png)
 ### 4.4 多成分反應
 測試參數：
 * k = 0.1 L/(mol·s)
@@ -185,7 +185,7 @@ python -m venv .venv
 * B 最終濃度約為 0.1667 mol/L
 * C 最終濃度約為 0.8333 mol/L
 * A、B 的轉化率皆為 83.33%
-[多成分反應](images/Figure_4.png)
+![多成分反應](Figure_4.png)
 
 ## 5. 程式架構說明
 ### 5.1 專題檔案
